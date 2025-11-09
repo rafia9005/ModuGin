@@ -1,0 +1,29 @@
+{"level":"INFO","timestamp":"2025-11-09T19:11:24.920+0700","logger":"go-modular","caller":"app/app.go:47","message":"Initializing application..."}
+{"level":"INFO","timestamp":"2025-11-09T19:11:36.910+0700","logger":"go-modular","caller":"app/app.go:47","message":"Initializing application..."}
+{"level":"INFO","timestamp":"2025-11-09T19:11:36.916+0700","logger":"go-modular","caller":"app/app.go:106","message":"Application initialization completed"}
+{"level":"ERROR","timestamp":"2025-11-09T19:11:36.916+0700","logger":"go-modular","caller":"logger/logger.go:162","message":"Ignored key without a value.","ignored":":8080"}
+{"level":"INFO","timestamp":"2025-11-09T19:11:36.916+0700","logger":"go-modular","caller":"app/app.go:117","message":"Starting server on %s"}
+{"level":"INFO","timestamp":"2025-11-09T19:12:01.528+0700","logger":"go-modular","caller":"app/app.go:47","message":"Initializing application..."}
+{"level":"INFO","timestamp":"2025-11-09T19:12:01.530+0700","logger":"go-modular","caller":"app/app.go:106","message":"Application initialization completed"}
+{"level":"ERROR","timestamp":"2025-11-09T19:12:01.530+0700","logger":"go-modular","caller":"logger/logger.go:162","message":"Ignored key without a value.","ignored":":8080"}
+{"level":"INFO","timestamp":"2025-11-09T19:12:01.530+0700","logger":"go-modular","caller":"app/app.go:117","message":"Starting server on %s"}
+{"level":"INFO","timestamp":"2025-11-09T19:13:38.132+0700","logger":"go-modular","caller":"app/app.go:47","message":"Initializing application..."}
+{"level":"INFO","timestamp":"2025-11-09T19:13:38.134+0700","logger":"go-modular","caller":"app/app.go:106","message":"Application initialization completed"}
+{"level":"INFO","timestamp":"2025-11-09T19:13:38.134+0700","logger":"go-modular","caller":"app/app.go:117","message":"Starting server","host":":8080"}
+{"level":"INFO","timestamp":"2025-11-09T19:13:38.134+0700","logger":"go-modular","caller":"server/server.go:65","message":"ModuGin server starting","host":":8080"}
+{"level":"INFO","timestamp":"2025-11-09T19:13:45.596+0700","logger":"go-modular","caller":"server/server.go:88","message":"Server is shutting down","signal":"interrupt"}
+{"level":"INFO","timestamp":"2025-11-09T19:17:05.379+0700","logger":"go-modular","caller":"app/app.go:47","message":"Initializing application..."}
+{"level":"INFO","timestamp":"2025-11-09T19:17:05.380+0700","logger":"go-modular","caller":"app/app.go:106","message":"Application initialization completed"}
+{"level":"INFO","timestamp":"2025-11-09T19:17:05.380+0700","logger":"go-modular","caller":"app/app.go:117","message":"Starting server","host":":8080"}
+{"level":"INFO","timestamp":"2025-11-09T19:17:05.380+0700","logger":"go-modular","caller":"server/server.go:65","message":"ModuGin server starting","host":":8080"}
+{"level":"INFO","timestamp":"2025-11-09T19:18:06.185+0700","logger":"go-modular","caller":"server/server.go:88","message":"Server is shutting down","signal":"interrupt"}
+{"level":"INFO","timestamp":"2025-11-09T19:18:06.826+0700","logger":"go-modular","caller":"app/app.go:47","message":"Initializing application..."}
+{"level":"INFO","timestamp":"2025-11-09T19:18:06.827+0700","logger":"go-modular","caller":"app/app.go:106","message":"Application initialization completed"}
+{"level":"INFO","timestamp":"2025-11-09T19:18:06.827+0700","logger":"go-modular","caller":"app/app.go:117","message":"Starting server","host":":8080"}
+{"level":"INFO","timestamp":"2025-11-09T19:18:06.827+0700","logger":"go-modular","caller":"server/server.go:65","message":"ModuGin server starting","host":":8080"}
+{"level":"INFO","timestamp":"2025-11-09T19:18:42.760+0700","logger":"go-modular","caller":"server/server.go:88","message":"Server is shutting down","signal":"interrupt"}
+{"level":"INFO","timestamp":"2025-11-09T19:18:43.575+0700","logger":"go-modular","caller":"app/app.go:47","message":"Initializing application..."}
+{"level":"INFO","timestamp":"2025-11-09T19:18:43.576+0700","logger":"go-modular","caller":"app/app.go:106","message":"Application initialization completed"}
+{"level":"INFO","timestamp":"2025-11-09T19:18:43.576+0700","logger":"go-modular","caller":"app/app.go:117","message":"Starting server","host":":8080"}
+{"level":"INFO","timestamp":"2025-11-09T19:18:43.577+0700","logger":"go-modular","caller":"server/server.go:65","message":"ModuGin server starting","host":":8080"}
+{"level":"INFO","timestamp":"2025-11-09T19:19:07.088+0700","logger":"go-modular","caller":"server/server.go:88","message":"Server is shutting down","signal":"interrupt"}

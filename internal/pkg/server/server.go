@@ -3,12 +3,13 @@ package server
 import (
 	"context"
 	"fmt"
-	"log"
 	"net/http"
 	"os"
 	"os/signal"
 	"syscall"
 	"time"
+
+	"ModuGin/internal/pkg/logger"
 )
 
 type IServer interface {
@@ -27,6 +28,8 @@ type ServerContext struct {
 	ReadTimeout  time.Duration
 	WriteTimeout time.Duration
 	IdleTimeout  time.Duration
+
+	Logger *logger.Logger // Add logger field
 }
 
 func NewServer(s ServerContext) IServer {
@@ -58,28 +61,42 @@ func (s ServerContext) Run() {
 		IdleTimeout:  s.IdleTimeout * time.Second,
 	}
 
-	fmt.Println(`
-	ModuGin
-	`)
-
-	log.Printf("Server Running on : %v", s.Host)
+	if s.Logger != nil {
+		s.Logger.Info("ModuGin server starting", "host", s.Host)
+	} else {
+		fmt.Println("ModuGin server starting on", s.Host)
+	}
 
 	signal.Notify(runChan, os.Interrupt, syscall.SIGTERM)
 
 	go func() {
 		if err := server.ListenAndServe(); err != nil {
 			if err != http.ErrServerClosed {
-				log.Fatalf("Server failed to start due to err: %v", err)
+				if s.Logger != nil {
+					s.Logger.Fatal("Server failed to start", "error", err)
+				} else {
+					fmt.Printf("Server failed to start due to err: %v\n", err)
+					os.Exit(1)
+				}
 			}
 		}
 	}()
 
 	interrupt := <-runChan
 
-	log.Fatalf("Server is shutting down due to %+v\n", interrupt)
+	if s.Logger != nil {
+		s.Logger.Info("Server is shutting down", "signal", interrupt)
+	} else {
+		fmt.Printf("Server is shutting down due to %+v\n", interrupt)
+	}
 
 	if err := server.Shutdown(ctx); err != nil {
-		log.Fatalf("Server was unable to gracefully shutdown due to err: %+v", err)
+		if s.Logger != nil {
+			s.Logger.Error("Server was unable to gracefully shutdown", "error", err)
+		} else {
+			fmt.Printf("Server was unable to gracefully shutdown due to err: %+v\n", err)
+			os.Exit(1)
+		}
 	}
 }
 
